@@ -4,3 +4,6 @@
 
 # compiled 
 *.mojoc
+
+# Advent of Code Input
+input.txt
