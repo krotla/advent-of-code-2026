@@ -9,3 +9,4 @@ version = "0.1.0"
 
 [dependencies]
 mojo = ">=1.3.0.dev2026120105,<2"
+numpy = ">=2.5.5,<3"
