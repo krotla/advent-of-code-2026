@@ -6,4 +6,4 @@
 *.mojoc
 
 # Advent of Code Input
-input.txt
+*input.txt
